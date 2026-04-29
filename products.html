@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products | Nathan Electronics - Kampala</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+<header class="main-header">
+    <div class="container nav-container">
+        <div class="logo">
+            <h1><i class="fas fa-microchip"></i> Nathan Electronics</h1>
+            <p class="tagline">Kampala, Uganda | Free Delivery in Kampala</p>
+        </div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="products.html"><i class="fas fa-mobile-alt"></i> Products</a></li>
+                <li><a href="about.html"><i class="fas fa-info-circle"></i> About</a></li>
+                <li><a href="contact.html"><i class="fas fa-envelope"></i> Contact</a></li>
+                <li><a href="cart.html"><i class="fas fa-shopping-cart"></i> Cart <span id="cart-count">0</span></a></li>
+                <li><a href="login.html"><i class="fas fa-user-circle"></i> <span id="user-status">Account</span></a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <div class="container">
+        <div class="page-header">
+            <h1><i class="fas fa-mobile-alt"></i> All Products</h1>
+            <p>Browse our collection of premium electronics available in Kampala</p>
+        </div>
+
+        <!-- Filter Bar -->
+        <div class="filter-bar">
+            <div class="filter-group">
+                <label>Category:</label>
+                <select id="category-filter">
+                    <option value="all">All Categories</option>
+                    <option value="iPhone">Apple iPhones</option>
+                    <option value="Samsung">Samsung Galaxy</option>
+                    <option value="Laptop">Laptops</option>
+                    <option value="Speaker">Speakers</option>
+                    <option value="Accessories">Accessories</option>
+                </select>
+            </div>
+            <div class="filter-group">
+                <label>Price Range:</label>
+                <select id="price-filter">
+                    <option value="all">All Prices</option>
+                    <option value="under500k">Under 500,000 UGX</option>
+                    <option value="500k-1m">500k - 1,000,000 UGX</option>
+                    <option value="1m-2m">1M - 2M UGX</option>
+                    <option value="above2m">Above 2M UGX</option>
+                </select>
+            </div>
+            <div class="filter-group">
+                <label>Search:</label>
+                <input type="text" id="search-input" placeholder="Search products...">
+            </div>
+            <button id="search-btn" class="btn-secondary">Search</button>
+            <button id="reset-filters" class="btn-outline">Reset</button>
+        </div>
+
+        <!-- Products Grid -->
+        <div id="products-container" class="product-grid">
+            <!-- Products loaded via JS -->
+        </div>
+
+        <!-- Pagination -->
+        <div id="pagination" class="pagination">
+            <!-- Pagination loaded via JS -->
+        </div>
+    </div>
+</main>
+
+<footer>
+    <div class="container">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3><i class="fas fa-microchip"></i> Nathan Electronics</h3>
+                <p>Shop UG 123, Freedom City, Najjanankumbi, Kampala</p>
+                <p><i class="fas fa-phone"></i> +256 700 123 456</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <p><a href="about.html">About Us</a></p>
+                <p><a href="contact.html">Contact</a></p>
+                <p><a href="cart.html">My Cart</a></p>
+            </div>
+            <div class="footer-section">
+                <h4>Payment</h4>
+                <p>MTN Mobile Money</p>
+                <p>Airtel Money</p>
+                <p>Cash on Delivery</p>
+            </div>
+        </div>
+        <hr>
+        <p>&copy; 2026 Nathan Electronics - Kampala, Uganda</p>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
